@@ -1,4 +1,4 @@
-![Minecraft Matcha Flavoured - A datapack designed to reward casual players. No more mob grinders, xp farms, or villager torture chambers](https://cdn.modrinth.com/data/cached_images/9fe0e32873c6558ff6c38765b432bdc4da8bc676.png)
+![Minecraft Matcha Flavoured - A datapack designed to reward casual players. No more mob grinders, xp farms, or villager torture chambers](https://files.catbox.moe/ptx653.png)
 
 Auxiliary is a fork of the popular minecraft datapack "Matcha Flavoured". designed to reward casual and non-technical players who don't enjoy making mob farms, or engaging in the technical aspects of minecraft. The goal being for casual players, who like to play slowly, to be able to gather the same amount of resources technical players do in the same amount of time. 
 
